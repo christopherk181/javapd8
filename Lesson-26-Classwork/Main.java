@@ -96,5 +96,5 @@ class Main {
 }
 //ps cryptography is ceaser cipher because I will forget and cristopher might forget
 //cipher for book cipher
-//a = apple b = books c = cake d = door e=engine f = fiber g=gas h=hazard i = ice j=jewelery k=knight l=lamp m=monitor n=nut o=orange p=payment q=queen r=raise s=same t=train u=umbrella v=van w=wash x=xylophone y=yoyo z=zombie 
+//a = apple b = books c = cake d = door e= engine f = fiber g= gas h= hazard i = ice j= jewelery k= knight l= lamp m= monitor n=nut o=orange p=payment q=queen r=raise s=same t=train u=umbrella v=van w=wash x=xylophone y=yoyo z=zombie 
 //A = Apple B = Books C = Cake D = Door E = Engine F = Fiber G = Gas H = Hazard I = Ice J = Jewelry K = Knight L = Lamp M = Monitor N = Nut O = Orange P = Payment Q = Queen R = Raise S = Same T = Train U = Umbrella V = Van W = Wash X = Xylophone Y = Yoyo Z = Zombie
