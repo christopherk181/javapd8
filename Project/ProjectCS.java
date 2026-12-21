@@ -239,7 +239,7 @@ int ceaser_cipher(String txt){
   String bld = "";
   char ch = txt.charAt();
   String ascii = (char)ch;
-  int ascii2 = ascii+=3;
+  int ascii2 = ascii+=2;
   if(ascii2 > 90){
     ascii2 += 6
   }
