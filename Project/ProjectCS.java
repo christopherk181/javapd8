@@ -74,166 +74,166 @@ String subEncryption(String s, char[] sub, char[] sub2){
 
     
      if(ch == 65){
-      return "Apple";
+      bld+= "Apple";
     }
     elseif(ch == 66){
-      return "Books";
+      bld+= "Books";
     }
     elseif(ch ==67){
-      return "Cake";
+      bld+= "Cake";
     }
     elseif(ch == 68){
-      return "Door";
+      bld+= "Door";
     }
     elseif(ch ==69){
-      return "Engine";
+      bld+= "Engine";
     }
     elseif(ch == 70){
-      return "Fiber";
+      bld+= "Fiber";
     }
     elseif(ch ==71){
-      return "Gas";
+      bld+= "Gas";
     }
     elseif(ch == 72){
-      return "Hazard";
+      bld+= "Hazard";
     }
     elseif(ch ==73){
-      return "Ice";
+      bld+= "Ice";
     }
     elseif(ch == 74){
-      return "Jewelry";
+      bld+= "Jewelry";
     }
     elseif(ch ==75){
-      return "Knight";
+      bld+= "Knight";
     }
     elseif(ch ==76){
-      return "Lamp";
+      bld+= "Lamp";
     }
     elseif(ch ==77){
-      return "Monitor";
+      bld+= "Monitor";
     }
     elseif(ch ==78){
-      return "Nut";
+      bld+= "Nut";
     }
     elseif(ch ==79){
-      return "Orange";
+      bld+= "Orange";
     }
     elseif(ch ==80){
-      return "Payment";
+      bld+= "Payment";
     }
     elseif(ch ==81){
-      return "Queen";
+      bld+= "Queen";
     }
     elseif(ch ==82){
-      return "Raise";
+      bld+= "Raise";
     }
     elseif(ch ==83){
-      return "Same";
+      bld+= "Same";
     }
     elseif(ch ==84){
-      return "Train";
+      bld+= "Train";
     }
     elseif(ch ==85){
-      return "Umbrella";
+      bld+= "Umbrella";
     }
     elseif(ch ==86){
-      return "Van";
+      bld+= "Van";
     }
     elseif(ch ==87){
-      return "Wash";
+      bld+= "Wash";
     }
     elseif(ch ==88){
-      return "Xylophone";
+      bld+= "Xylophone";
     }
     elseif(ch ==89){
-      return "Yoyo";
+      bld+= "Yoyo";
     }
     elseif(ch ==90){
-      return "Zombie";
+      bld+= "Zombie";
     }
     if(ch == 97){
-      return "apple";
+      bld+= "apple";
     }
     elseif(ch == 98){
-      return "books";
+      bld+= "books";
     }
     elseif(ch ==99){
-      return "cake";
+      bld+= "cake";
     }
     elseif(ch == 100){
-      return "door";
+      bld+= "door";
     }
     elseif(ch ==101){
-      return "engine";
+      bld+= "engine";
     }
     elseif(ch == 102){
-      return "fiber";
+      bld+= "fiber";
     }
     elseif(ch ==103){
-      return "gas";
+      bld+= "gas";
     }
     elseif(ch == 104){
-      return "hazard";
+      bld+= "hazard";
     }
     elseif(ch ==105){
-      return "ice";
+      bld+= "ice";
     }
     elseif(ch == 106){
-      return "jewelry";
+      bld+= "jewelry";
     }
     elseif(ch ==107){
-      return "knight";
+      bld+= "knight";
     }
     elseif(ch ==108){
-      return "lamp";
+      bld+= "lamp";
     }
     elseif(ch ==109){
-      return "monitor";
+      bld+= "monitor";
     }
     elseif(ch ==110){
-      return "nut";
+      bld+= "nut";
     }
     elseif(ch ==111){
-      return "orange";
+      bld+= "orange";
     }
     elseif(ch ==112){
-      return "payment";
+      bld+= "payment";
     }
     elseif(ch ==113){
-      return "queen";
+      bld+= "queen";
     }
     
     elseif(ch ==114){
-      return "raise";
+      bld+= "raise";
     }
     elseif(ch ==115){
-      return "same";
+      bld+= "same";
     }
     elseif(ch ==116){
-      return "train";
+      bld+= "train";
     }
     elseif(ch ==117){
-      return "umbrella";
+      bld+= "umbrella";
     }
     elseif(ch ==118){
-      return "van";
+      bld+= "van";
     }
     elseif(ch ==119){
-      return "wash";
+      bld+= "wash";
     }
     elseif(ch ==120){
-      return "xylophone";
+      bld+= "xylophone";
     }
     elseif(ch ==121){
-      return "yoyo";
+      bld+= "yoyo";
     }
     elseif(ch ==122){
-      return "zombie";
+      bld+= "zombie";
     }
     bld+=(int)ascii;
   }
  
- return bld;
+  return bld;
 }
 int ceaser_cipher(String txt){
   String bld = "";
@@ -242,10 +242,15 @@ int ceaser_cipher(String txt){
   int ascii2 = ascii+=2;
   if(ascii2 > 90){
     ascii2 += 6
+    bld+= (int)ascii2;
   }
   elseif(ascii2 > 122){
   ascii2 -= 56
+  bld+= (int)ascii2;
 }
+
+ 
+  return build;
 }
 String Binaryencryption(String s, char[] sub, char[] sub2){
   
@@ -255,161 +260,160 @@ String Binaryencryption(String s, char[] sub, char[] sub2){
 
     
      if(ch == 65){
-      return "01000001 ";
+      bld+= "01000001 ";
     }
     elseif(ch == 66){
-      return "01000010 ";
+      bld+= "01000010 ";
     }
     elseif(ch ==67){
-      return "01000011 ";
+      bld+= "01000011 ";
     }
     elseif(ch == 68){
-      return "01000100 ";
+      bld+= "01000100 ";
     }
     elseif(ch ==69){
-      return "01000101 ";
+      bld+= "01000101 ";
     }
     elseif(ch == 70){
-      return "01000110 ";
+      bld+= "01000110 ";
     }
     elseif(ch ==71){
-      return "01000111 ";
+      bld+= "01000111 ";
     }
     elseif(ch == 72){
-      return "01001000 ";
+      bld+= "01001000 ";
     }
     elseif(ch ==73){
-      return "01001001 ";
+      bld+= "01001001 ";
     }
     elseif(ch == 74){
-      return "01001010 ";
+      bld+= "01001010 ";
     }
     elseif(ch ==75){
-      return "01001011 ";
+      bld+= "01001011 ";
     }
     elseif(ch ==76){
-      return "01001100 ";
+      bld+= "01001100 ";
     }
     elseif(ch ==77){
-      return "01001101 ";
+      bld+= "01001101 ";
     }
     elseif(ch ==78){
-      return "01001110 ";
+      bld+= "01001110 ";
     }
     elseif(ch ==79){
-      return "01001111 ";
+      bld+= "01001111 ";
     }
     elseif(ch ==80){
-      return "01010000 ";
+      bld+= "01010000 ";
     }
     elseif(ch ==81){
-      return "01010001 ";
+      bld+= "01010001 ";
     }
     elseif(ch ==82){
-      return "01010010 ";
+      bld+= "01010010 ";
     }
     elseif(ch ==83){
-      return "01010011 ";
+      bld+= "01010011 ";
     }
     elseif(ch ==84){
-      return "01010100 ";
+      bld+= "01010100 ";
     }
     elseif(ch ==85){
-      return "01010101 ";
+      bld+= "01010101 ";
     }
     elseif(ch ==86){
-      return "01010110 ";
+      bld+= "01010110 ";
     }
     elseif(ch ==87){
-      return "01010111 ";
+      bld+= "01010111 ";
     }
     elseif(ch ==88){
-      return "01011000 ";
+      bld+= "01011000 ";
     }
     elseif(ch ==89){
-      return "01011001  ";
+      bld+= "01011001  ";
     }
     elseif(ch ==90){
-      return "01011010  ";
+      bld+= "01011010  ";
     }
     if(ch == 97){
-      return "01100001 ";
+      bld+= "01100001 ";
     }
     elseif(ch == 98){
-      return "01100010 ";
+      bld+= "01100010 ";
     }
     elseif(ch ==99){
-      return "01100011 ";
+      bld+= "01100011 ";
     }
     elseif(ch == 100){
-      return "01100100 ";
+      bld+= "01100100 ";
     }
     elseif(ch ==101){
-      return "01100101 ";
+      bld+= "01100101 ";
     }
     elseif(ch == 102){
-      return "01100110 ";
+      bld+= "01100110 ";
     }
     elseif(ch ==103){
-      return "01100111 ";
+      bld+= "01100111 ";
     }
     elseif(ch == 104){
-      return "01101000 ";
+      bld+= "01101000 ";
     }
     elseif(ch ==105){
-      return "01101001 ";
+      bld+= "01101001 ";
     }
     elseif(ch == 106){
-      return "01101010 ";
+      bld+= "01101010 ";
     }
     elseif(ch ==107){
-      return "01101011 ";
+      bld+= "01101011 ";
     }
     elseif(ch ==108){
-      return "01101100 ";
+      bld+= "01101100 ";
     }
     elseif(ch ==109){
-      return "01101101 ";
+      bld+= "01101101 ";
     }
     elseif(ch ==110){
-      return "01101110 ";
+      bld+= "01101110 ";
     }
     elseif(ch ==111){
-      return "01101111 ";
+      bld+= "01101111 ";
     }
     elseif(ch ==112){
-      return "01110000 ";
+      bld+= "01110000 ";
     }
     elseif(ch ==113){
-      return "01110001 ";
+      bld+= "01110001 ";
     }
-    
     elseif(ch ==114){
-      return "01110010 ";
+      bld+= "01110010 ";
     }
     elseif(ch ==115){
-      return "01110011 ";
+      bld+= "01110011 ";
     }
     elseif(ch ==116){
-      return "01110100 ";
+      bld+= "01110100 ";
     }
     elseif(ch ==117){
-      return "01110101 ";
+      bld+= "01110101 ";
     }
     elseif(ch ==118){
-      return "01110110 ";
+      bld+= "01110110 ";
     }
     elseif(ch ==119){
-      return "01110111 ";
+      bld+= "01110111 ";
     }
     elseif(ch ==120){
-      return "01111000 ";
+      bld+= "01111000 ";
     }
     elseif(ch ==121){
-      return "01111001 ";
+      bld+= "01111001 ";
     }
     elseif(ch ==122){
-      return "01111010";
+      bld+= "01111010";
     }
     bld+=(int)ascii;
     return bld;
